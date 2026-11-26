@@ -23,6 +23,6 @@ config.status
 htslib.pc.tmp
 htslib_static.mk
 hts-object-files
-bcftools-1.24/version.h
-bcftools-1.24/htslib-1.24/version.h
-samtools-1.24/version.h
+bcftools-1.25/version.h
+bcftools-1.25/htslib-1.25/version.h
+samtools-1.25/version.h

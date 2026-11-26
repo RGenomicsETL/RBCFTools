@@ -70,9 +70,9 @@ DONTCHECKMEIN.R
 ^_pkgdown\.yml$
 ^docs$
 ^pkgdown$
-^src/bcftools-1.24/bcftools$
-^src/bcftools-1.24/libbcftools.a$
-^src/bcftools-1.24/libbcftools.so$
+^src/bcftools-1.25/bcftools$
+^src/bcftools-1.25/libbcftools.a$
+^src/bcftools-1.25/libbcftools.so$
 ^src/bcftools-1\.24/version\.h$
 ^src/bcftools-1\.24/htslib-1\.24/version\.h$
 ^src/bcftools-1\.24/htslib-1\.24/(annot-tsv|bgzip|htsfile|tabix)$

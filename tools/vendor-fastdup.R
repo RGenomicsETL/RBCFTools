@@ -66,7 +66,7 @@ receipt <- c(
   sprintf("PatchDirectory: %s", lock[["PatchDirectory"]]),
   sprintf("Patches: %s", lock[["Patches"]]),
   "VendoredScope: FastDup sources and required bundled header libraries; upstream HTSlib and test data omitted",
-  "HTSlib: src/bcftools-1.24/htslib-1.24 (configured once by RBCFTools)",
+  "HTSlib: src/bcftools-1.25/htslib-1.25 (configured once by RBCFTools)",
   sprintf("VendoredAtUTC: %s", format(Sys.time(), tz = "UTC", usetz = TRUE)),
   sprintf("License: %s", lock[["License"]])
 )

@@ -9,19 +9,19 @@ rm -rf inst/htslib
 rm -rf inst/samtools
 rm -rf inst/fastdup
 rm -rf src/fastdup-1.0.0/build
-if [ -f src/samtools-1.24/config.mk ]; then
-    cd src/samtools-1.24
+if [ -f src/samtools-1.25/config.mk ]; then
+    cd src/samtools-1.25
     ${MAKE} clean >/dev/null 2>&1
     cd "${THISDir}"
 fi
-rm -f src/samtools-1.24/config.h
-rm -f src/samtools-1.24/config.log
-rm -f src/samtools-1.24/config.mk
-rm -f src/samtools-1.24/config.status
-rm -f src/samtools-1.24/samtools
-rm -f src/samtools-1.24/version.h
-rm -f src/samtools-1.24/libst.a
-cd src/bcftools-1.24/htslib-1.24
+rm -f src/samtools-1.25/config.h
+rm -f src/samtools-1.25/config.log
+rm -f src/samtools-1.25/config.mk
+rm -f src/samtools-1.25/config.status
+rm -f src/samtools-1.25/samtools
+rm -f src/samtools-1.25/version.h
+rm -f src/samtools-1.25/libst.a
+cd src/bcftools-1.25/htslib-1.25
 ${MAKE} clean
 cd ..
 ${MAKE} clean
@@ -31,25 +31,25 @@ rm src/*dylib || true
 rm src/*o || true
 find src -type f -name '*.pico' -delete
 rm -f src/Makevars
-rm -f src/bcftools-1.24/version.h
-rm -f src/bcftools-1.24/htslib-1.24/version.h
-rm -f src/bcftools-1.24/bcftools src/bcftools-1.24/libbcftools.a
-rm -f src/bcftools-1.24/libbcftools.so
-rm -f src/bcftools-1.24/config.h src/bcftools-1.24/config.log
-rm -f src/bcftools-1.24/config.mk src/bcftools-1.24/config.status
-rm -f src/bcftools-1.24/htslib-1.24/annot-tsv
-rm -f src/bcftools-1.24/htslib-1.24/bgzip
-rm -f src/bcftools-1.24/htslib-1.24/htsfile
-rm -f src/bcftools-1.24/htslib-1.24/tabix
-rm -f src/bcftools-1.24/htslib-1.24/hfile_*.so
-rm -f src/bcftools-1.24/htslib-1.24/libhts.a
-rm -f src/bcftools-1.24/htslib-1.24/libhts.so*
-rm -f src/bcftools-1.24/htslib-1.24/ref_cache/ref-cache
-rm -f src/bcftools-1.24/htslib-1.24/config.h
-rm -f src/bcftools-1.24/htslib-1.24/config.log
-rm -f src/bcftools-1.24/htslib-1.24/config.mk
-rm -f src/bcftools-1.24/htslib-1.24/config.status
-rm -f src/bcftools-1.24/htslib-1.24/rbcftools_htslib.map
-rm -f src/bcftools-1.24/htslib-1.24/htslib.pc.tmp
-rm -f src/bcftools-1.24/htslib-1.24/htslib_static.mk
-rm -f src/bcftools-1.24/htslib-1.24/hts-object-files
+rm -f src/bcftools-1.25/version.h
+rm -f src/bcftools-1.25/htslib-1.25/version.h
+rm -f src/bcftools-1.25/bcftools src/bcftools-1.25/libbcftools.a
+rm -f src/bcftools-1.25/libbcftools.so
+rm -f src/bcftools-1.25/config.h src/bcftools-1.25/config.log
+rm -f src/bcftools-1.25/config.mk src/bcftools-1.25/config.status
+rm -f src/bcftools-1.25/htslib-1.25/annot-tsv
+rm -f src/bcftools-1.25/htslib-1.25/bgzip
+rm -f src/bcftools-1.25/htslib-1.25/htsfile
+rm -f src/bcftools-1.25/htslib-1.25/tabix
+rm -f src/bcftools-1.25/htslib-1.25/hfile_*.so
+rm -f src/bcftools-1.25/htslib-1.25/libhts.a
+rm -f src/bcftools-1.25/htslib-1.25/libhts.so*
+rm -f src/bcftools-1.25/htslib-1.25/ref_cache/ref-cache
+rm -f src/bcftools-1.25/htslib-1.25/config.h
+rm -f src/bcftools-1.25/htslib-1.25/config.log
+rm -f src/bcftools-1.25/htslib-1.25/config.mk
+rm -f src/bcftools-1.25/htslib-1.25/config.status
+rm -f src/bcftools-1.25/htslib-1.25/rbcftools_htslib.map
+rm -f src/bcftools-1.25/htslib-1.25/htslib.pc.tmp
+rm -f src/bcftools-1.25/htslib-1.25/htslib_static.mk
+rm -f src/bcftools-1.25/htslib-1.25/hts-object-files

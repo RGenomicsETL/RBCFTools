@@ -6,7 +6,7 @@ and SHA-256 are declared in `tools/fastdup-upstream.dcf`.
 
 1. `0001-use-external-htslib.patch` lowers the unnecessarily new CMake floor to
    3.16 and adds `FASTDUP_HTSLIB_ROOT`. RBCFTools points it at its canonical
-   HTSlib 1.24 source/build tree; FastDup's HTSlib copy is not vendored.
+   HTSlib 1.25 source/build tree; FastDup's HTSlib copy is not vendored.
 2. `0002-wide-optical-coordinates.patch` uses 32-bit tile/x/y fields. Upstream
    intentionally retained Picard's signed-16-bit optical-coordinate overflow.
 3. `0003-separate-libraries.patch` includes the SAM read group's `LB` library in

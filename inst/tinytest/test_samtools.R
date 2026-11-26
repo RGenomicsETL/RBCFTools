@@ -26,7 +26,7 @@ if (nchar(samtools) > 0L) {
   )
   expect_identical(
     samtools_version(),
-    "1.24",
+    "1.25",
     info = "the bundled Samtools version should match the vendored release"
   )
 
