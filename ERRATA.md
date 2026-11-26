@@ -62,7 +62,7 @@ the advertised policies:
 
 **RBCFTools correction:** the upstream HTSlib directory is excluded.
 `0001-use-external-htslib.patch` adds `FASTDUP_HTSLIB_ROOT`, and package
-configuration points it to `src/bcftools-1.24/htslib-1.24`. FastDup,
+configuration points it to `src/bcftools-1.25/htslib-1.25`. FastDup,
 Samtools, BCFtools, and the R native library are therefore compiled from
 the package’s one canonical HTSlib source/configuration.
 

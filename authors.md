@@ -34,13 +34,13 @@ Source:
 
 Toure S, Zhang Z, Li Y (2026). *RBCFTools: Bundled 'FastDup',
 'Samtools', 'BCFtools', and 'HTSlib' Utilities*. R package version
-1.24-1.1.1.9000, <https://github.com/RGenomicsETL/RBCFTools>.
+1.25-1.1.1.9000, <https://github.com/RGenomicsETL/RBCFTools>.
 
     @Manual{,
       title = {RBCFTools: Bundled 'FastDup', 'Samtools', 'BCFtools', and 'HTSlib' Utilities},
       author = {Sounkou Mahamane Toure and Zhonghai Zhang and Yewen Li},
       year = {2026},
-      note = {R package version 1.24-1.1.1.9000},
+      note = {R package version 1.25-1.1.1.9000},
       url = {https://github.com/RGenomicsETL/RBCFTools},
     }
 
@@ -52,11 +52,11 @@ Toure S, Zhang Z, Li Y (2026). *RBCFTools: Bundled 'FastDup',
 
     - bcftools/htslib Authors
 
-    see src/bcftools-1.24/AUTHORS
+    see src/bcftools-1.25/AUTHORS
 
     - Samtools Authors and Genome Research Ltd. (2008-2026)
 
-    see src/samtools-1.24/AUTHORS and src/samtools-1.24/LICENSE
+    see src/samtools-1.25/AUTHORS and src/samtools-1.25/LICENSE
 
     - FastDup Authors Zhonghai Zhang and Yewen Li
       Copyright (c) 2025 Institute of Computing Technology,

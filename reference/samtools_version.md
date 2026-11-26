@@ -17,5 +17,5 @@ executable is unavailable on the current build.
 
 ``` r
 samtools_version()
-#> [1] "1.24"
+#> [1] "1.25"
 ```

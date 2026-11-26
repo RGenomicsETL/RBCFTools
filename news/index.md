@@ -1,6 +1,18 @@
 # Changelog
 
-## RBCFTools 1.24-1.1.1.9000 (development version)
+## RBCFTools 1.25-1.1.1.9000 (development version)
+
+### HTSlib, BCFtools and Samtools 1.25
+
+- The bundled HTSlib, BCFtools and Samtools are 1.25. HTSlib 1.25 fixes
+  index loading, multi-region iterator cleanup, FORMAT strings with NUL
+  bytes and CRAM decoding. BCFtools 1.25 fixes `!~` in filter
+  expressions, which passed every record, and `norm` for IUPAC reference
+  codes, `<DUP>` and breakends.
+- `tools/getbcftoolsSource.sh` recreates all three trees, and the
+  freeseek/score plugins, from checksum-verified archives;
+  `tools/getbcftoolsScoreSource.sh` is folded into it. The ISA-L and
+  BCFtools patches are rebased onto 1.25 with unchanged content.
 
 ### Uncompressed BAM between piped Samtools stages
 
@@ -14,9 +26,9 @@
 
 ### Opt-in ISA-L for BGZF blocks
 
-- The bundled HTSlib 1.24 carries the open HTSlib pull request
+- The bundled HTSlib 1.25 carries the open HTSlib pull request
   [samtools/htslib#1908](https://github.com/samtools/htslib/pull/1908)
-  as `tools/patches/htslib-1.24/isal-bgzf.patch`. ISA-L is off by
+  as `tools/patches/htslib-1.25/isal-bgzf.patch`. ISA-L is off by
   default. Install with `--configure-args=--with-isal`, or set
   `RBCFTOOLS_WITH_ISAL=yes`, to build with ISA-L (`libisal-dev`). Then
   BGZF blocks are decompressed with ISA-L, and compression levels 1 and
